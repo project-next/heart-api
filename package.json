@@ -86,8 +86,6 @@
 		"qs": "6.17.1",
 		"serialize-javascript": "7.1.4",
 		"fast-uri": "4.2.4",
-		"@eslint/eslintrc/minimatch": "3.1.5",
-		"minimatch": "11.0.10",
 		"glob": "14.0.6"
 	}
 }
