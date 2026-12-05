@@ -3473,10 +3473,10 @@ path-scurry@^3.0.0:
     lru-cache "^11.0.0"
     minipass "^7.1.2"
 
-path-to-regexp@9.0.0, path-to-regexp@^8.0.0:
-  version "9.0.0"
-  resolved "https://registry.yarnpkg.com/path-to-regexp/-/path-to-regexp-9.0.0.tgz#f6b516e6b5dbfbe9034a6fc1289bc687b26b70c7"
-  integrity sha512-kfo5HIFCfEH24bcHSWEFIfrwiCsm/DXR+j1fc0696VIdWkICdAcKH2LxRClvz5HQcG4iCQpb4qBZ7pttGPG/dA==
+path-to-regexp@9.0.1, path-to-regexp@^8.0.0:
+  version "9.0.1"
+  resolved "https://registry.yarnpkg.com/path-to-regexp/-/path-to-regexp-9.0.1.tgz#e59d139be59a5912a2fc7cd77222a396e837f172"
+  integrity sha512-chr6hUVY0v3a2i2VfLvSNuMYXG31fKOc/eTay7y1JqemLvtnHhCY7l6VoF83Q6OZOHajiEOD+P68nn5myU0R7g==
 
 phinx@1.1.0:
   version "1.1.0"
