@@ -86,6 +86,6 @@
 		"qs": "6.17.1",
 		"serialize-javascript": "7.1.5",
 		"fast-uri": "4.2.4",
-		"glob": "14.0.8"
+		"glob": "15.0.3"
 	}
 }
