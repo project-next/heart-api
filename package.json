@@ -83,7 +83,7 @@
 		"send": "1.2.1",
 		"path-to-regexp": "9.0.1",
 		"cross-spawn": "7.1.2",
-		"qs": "6.17.1",
+		"qs": "6.17.2",
 		"serialize-javascript": "7.1.5",
 		"fast-uri": "4.2.4",
 		"glob": "15.0.3"
