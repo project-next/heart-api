@@ -3202,10 +3202,10 @@ mongodb@~7.10:
     bson "^7.3.4"
     mongodb-connection-string-url "^7.0.2"
 
-mongoose@9.14.1:
-  version "9.14.1"
-  resolved "https://registry.yarnpkg.com/mongoose/-/mongoose-9.14.1.tgz#6b6ad46859266cefebe907f7e6c14dcfaaa9d193"
-  integrity sha512-KTOc6bcBV8ixKqfJcbOy2uK7E3Ula+FmIQjDUDhsk9jCsAx2BCo9/anxSoBPnPbB+/kUlkWFnox6kqL8xjjHfQ==
+mongoose@9.14.2:
+  version "9.14.2"
+  resolved "https://registry.yarnpkg.com/mongoose/-/mongoose-9.14.2.tgz#232af4a3948bc8f7a96b18a3e18e3b3ab97f1a17"
+  integrity sha512-q6TpICaUPyHzcraZywj3ifnvcr5lSOiVP7AqviV7KOK0nVC/0EJhzUc2rz/PxHEjtAQ4o/hrHaSvlMGrbvat5Q==
   dependencies:
     "@standard-schema/spec" "^1.1.0"
     kareem "3.4.1"
