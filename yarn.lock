@@ -2864,10 +2864,10 @@ istanbul-reports@^3.1.6:
     html-escaper "^2.0.0"
     istanbul-lib-report "^3.0.0"
 
-jose@6.3.1:
-  version "6.3.1"
-  resolved "https://registry.yarnpkg.com/jose/-/jose-6.3.1.tgz#3c46d409ff86f98dd90a33e0c33976f1199df2ef"
-  integrity sha512-mk93iX+xGxYGLrE4ClUZQ7ejfBIr6BO8ZZJ0/sFHlMAA1lJJRkVTN1eOOf+OWHvX6d0yEAixxyPOE7P6oZhOEg==
+jose@6.3.2:
+  version "6.3.2"
+  resolved "https://registry.yarnpkg.com/jose/-/jose-6.3.2.tgz#67597133da306f6505157cc5f97cd699ab1ea7c1"
+  integrity sha512-UvVSGOCrmuoy7cJSOD4tct89DSWIWemLHtw0A0JvnintS4Kt8WFfefj6zi6LAOMFZiavWQBrPhQRRMCqLIqzTQ==
 
 js-md4@^0.3.2:
   version "0.3.2"
